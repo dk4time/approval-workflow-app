@@ -1,0 +1,1 @@
+package com.example.approval.dto.request; import jakarta.validation.constraints.*; public record RequestDecisionDto(@Size(max=1000) String reason) {}

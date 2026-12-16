@@ -1,0 +1,1 @@
+package com.example.approval.config; import io.swagger.v3.oas.annotations.enums.*; import io.swagger.v3.oas.annotations.security.*; import org.springframework.context.annotation.Configuration; @Configuration @SecurityScheme(name="csrfToken",type=SecuritySchemeType.APIKEY,in=SecuritySchemeIn.HEADER,paramName="X-XSRF-TOKEN") public class OpenApiConfig {}

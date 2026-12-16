@@ -1,0 +1,1 @@
+package com.example.approval.dto.request; import com.example.approval.model.enums.*; import jakarta.validation.constraints.*; public record UpdateRequestDto(@NotBlank @Size(max=120) String title,@NotBlank @Size(max=2000) String description,@NotNull RequestCategory category,@NotNull RequestPriority priority) {}

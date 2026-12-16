@@ -1,0 +1,1 @@
+package com.example.approval.dto.auth; import jakarta.validation.constraints.*; public record RegisterRequestDto(@NotBlank @Size(max=100) String name,@NotBlank @Email @Size(max=180) String email,@NotBlank @Size(min=8,max=100) String password) {}
